@@ -1,0 +1,1 @@
+With The app now with workable views in angular we should be able to navigate through the site by simply changing the URL in the browser address bar. ng-route is asynchronously loading the home.html. It uses the routes.js page to pick the template and controller based on the config code in ng/routes.js 
