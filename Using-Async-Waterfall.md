@@ -13,8 +13,10 @@ I am using async.waterfall to manage multiple asynchronous operations. Here is h
 * Convert the poster image to Base64, assign it to show.poster and pass the show object to the final callback function.
 
 * Save the show object to database.
-
-  ``function(){}
+``javascript
+  ``
+function(){}
+``
 
 
 
